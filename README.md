@@ -25,3 +25,19 @@ Run `ng e2e` to execute the end-to-end tests via a platform of your choice. To u
 ## Further help
 
 To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+
+# COMANDOS
+
+npm install -g firebase-tools
+
+ng add @angular/fire
+
+firebase init hosting  -> Y  EduardoCruzfm/Tp-Final-Labo-IV
+
+firebase deploy --only hosting
+
+ng build            
+
+firebase deploy  
+
+-----------------
